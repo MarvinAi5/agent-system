@@ -2,6 +2,8 @@
 
 Use the shared Agent System rules and role guides. Add this project's instructions below.
 
+<!-- Optional owner setting: if the owner is a programmer, add a line here saying so (for example, that technical detail and questions are welcome). Leave this out if not. -->
+
 ## Commands and tools
 
 Write the commands to build, test, and run the project. Include any required versions and where to run each command.
