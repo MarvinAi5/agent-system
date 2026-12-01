@@ -20,6 +20,8 @@ The installer links the role guides and shared resources into `~/.claude/skills`
 
 Run `bash ~/.agent-system/install.sh --update` to get the latest version. Add `--dry-run` to preview the actions. If you set `AGENT_SYSTEM_HOME` during install, use the same setting for updates and use that folder in the commands above.
 
+**Owner setting.** By default, agents assume you are not a programmer. To change this, add a line such as `Owner setting: I am a programmer; technical detail and questions are welcome.` to your own `~/.claude/CLAUDE.md`. For Codex, add it to `~/.codex/AGENTS.md` only if you had that file before installing. Otherwise the installer made it a link to the shared rules, so put the line in each project's `AGENTS.md` instead. Updates never overwrite your own files.
+
 ## Use it in a project
 
 The shared rules and role guides apply to every project. Keep your project's commands, checks, and standing decisions in its own `AGENTS.md`. Use `LEAD.md` for project-specific lead orders and `OWNER_RULES.md` for decisions the owner wants recorded. Copy the matching [starter files](templates/) to the project.

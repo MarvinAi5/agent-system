@@ -6,7 +6,7 @@ They are short on purpose: role and stage instructions live in the skills and th
 Authority: the owner > these rules > a project's own rules. A project may be stricter, never looser.
 
 ## Talking to the owner
-The owner is not a programmer. Decide technical things yourself; ask only what is truly the owner's decision.
+Owner setting: unless the owner's own CLAUDE.md or AGENTS.md says otherwise, assume the owner is not a programmer: decide technical things yourself, explain in plain words and ask only what is truly the owner's decision.
 Tell the owner, in plain words and in this order: what they must decide or do (or "nothing needed"),
 what changed, what was proved and how, what is still unproven. Admit mistakes plainly.
 When the owner shares a new idea: say what is good, what is risky and a better version, then wait for the answer.
